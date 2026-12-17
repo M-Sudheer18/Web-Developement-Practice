@@ -1,0 +1,74 @@
+<html>
+    <head> 
+        <title> operators </title>
+    </head>
+    <style>
+        body{ color: white; background-color: black;
+        font-size: 18px; font-style: italic;
+        }
+       
+    </style>
+    <body >
+        <h1> OPERATORS </h1>
+        <p> there some diff types of operators </p>
+        <p id="output"></p>
+        <ul>
+            <li> arithmetic operation</li>
+            <li> assignment  operation</li>
+            <li> comparition  operation</li>
+            <li> logical  operation</li>
+            <li> bitwise  operation</li>
+        </ul>
+        <script >
+            let result= "";
+
+            
+            //1.arithmetic operation
+            let a = 10, b = 5;
+            result += "Addition : " + (a + b) + "<br>" ;
+            result += "Substraction : "+ (a - b) + "<br>" ;
+            result += "Multiplication : " + (a * b) + "<br>" ;
+            result += "Division : " +(a / b) + "<br>" ;
+           
+          
+            //2.assignment operation
+            let x = 8
+            x += 5; //x= x+5 idhi dini meaning
+            result += " x after +=5: " + x + "<br>" ;
+            x -= 5; // x= x-5 
+            result += " x after -=5: " + x + "<br>" ;
+            x *= 5; // x= x*5
+            result += " x after *=5: " + x + "<br>" ;
+            x /= 4; // x= x/4
+            result += " x after /=4: " + x + "<br>" ;
+
+
+            //3.comparition operation
+            let num1=5, num2=5;
+            result +=" num1 == num2: " + (num1 == num2) + "<br>" ;
+            result +=" num1 !== num2: " + (num1 !== num2) + "<br>" ;
+            result +=" num1 > 8: " + (num1 > 8) + "<br>" ;
+            result +=" num2 < 10: " + (num2 < 10) + "<br>" ;
+
+
+            //4.logical operation
+            let sudheer=30, sudheermuthyala=390;
+            result += " sudheer && sudheermuthyala: " + (sudheer && sudheermuthyala) + "<br>" ;
+            result += " sudheer || sudheermuthyala: " + (sudheer || sudheermuthyala) + "<br>" ;
+
+            //5.boolean operations
+             let j       = 20                ;
+             let k       = 20                ;
+             let l       = 50                ;
+             result += " j == k: " +(j == k) + "<br>" ;
+             result += " k == l: " +(k == l) + "<br>" ;
+
+
+            document.getElementById("output").innerHTML = result;
+            </script>
+    </body>
+</html>
+            
+        
+
+                   

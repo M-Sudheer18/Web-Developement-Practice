@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title> data types </title>
+</head>
+<style>
+    body{
+        color: white; background-color: black;
+    }
+   
+</style>
+<body>
+ <h1 style="font-size: 30px;"> DATA TYPES IN JAVA SCRIPT </h1>
+  <h2 style="font-style: italic; font-size: 20px;">
+    details about SUDHEER MUTHYALA</h2>
+    <p id="sudheer"></p>
+    <script>
+
+        // PRIMITIVE DATA TYPES
+        let name    = "sudheer muthyala";    //string (name = value) "keyword=value"    
+        let age     = "20"              ;
+        let num     = 28                ;    //Number (digits or number ni rep chesukuntam)
+        let bigint  = 22910428          ;    // basically int ante num or integer values so bigint ante pedha number
+        let btech   = true , pg = false ;    // boolean (true or fasle)
+        let nothing = null              ;    // null value em ivvakudadhu anukunte
+        let unfinished                  ;    // undedifed value there is no value
+        
+       
+
+        // NON PRIMITIVE DATA TYPES
+        let person  = {                             //object object basically written in curly brackets
+                      name       : "sudheer", 
+                      age        : 20,
+                      proffesion : "student",
+                      height     : 5.67
+                      };
+        
+        let sports,games   = ["freefire,cricket" , "hitwicket,kabbadi" , "wcc2,hockey" , "bgmi,kho-kho " ]; //array it is used to write no of values in one thing
+
+        // display output 
+        let output = document.getElementById("sudheer");
+
+        //outputs through
+        output.innerHTML = `
+        <p>full name: ${name +" chowdary"}</p>
+        <p>age: ${age}</p>
+        <p>pin : ${num}</p>
+        <p>pin number : ${bigint}</p>
+        <p>btech: ${btech}</p>
+        <p>hobbies: ${nothing}</p>
+        <p>unfinished: ${undefined}</p>
+        <p>height: ${person.height}</p>
+        <p>sports and games: ${sports, games[0]}</p>
+        `;
+        </script>
+</body>
+</html>

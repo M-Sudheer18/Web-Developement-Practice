@@ -1,0 +1,234 @@
+<html>
+<head>
+    <title> PROJECT USING HTML , CSS , JAVASCRIPT  </title>
+</head>
+  <style>
+     
+     * {
+        margin     :  0 ;
+        padding    :  0 ;
+        box-sizing : border-box;
+        background-color:  rgba(2, 66, 41, 0.751);
+     }
+
+     body {
+        background-color  : black;
+        justify-content   : center;
+        align-items       : center;
+        font-family       : Arial, Helvetica, sans-serif;
+        display           : flex  ;
+        height            : 100vh;
+        margin            : 10px; 
+    }
+
+    .calculator{
+        border-radius     : 20px;
+        background-color  : cyan;
+        padding           : 30px;
+        box-shadow        : 0px 0px 10px rgb(15, 15, 15, 0.15);
+    }
+
+    #project {
+        width             : 100%;
+        height            : 60px;
+        font-size         : 2.5em;
+        text-align        : right;
+        padding           : 10px;
+        margin-bottom     : 20px;
+        border            : 2px dotted black;
+        border-radius     : 15px;
+        color             : black;
+        background-color  : snow;
+        cursor            : grab;
+    }
+
+    .buttons {
+        display                : grid;
+        grid-template-columns  : repeat( 4, 1fr) ; /*ikkada 4 ante oka coloumn lo enni buttons ravali ani */
+        gap                    : 5px; /* button ki button ki madhyalo gap ki */
+    }
+
+    button {
+        padding           : 20px;
+        font-size         : 1.5em; /* 30px anna same ney*/
+        cursor            : pointer;
+        background-color  : indianred;
+        border            : 2px solid black;
+        border-radius     : 10px;
+        transition        : background-color 1.5s , transform  2s ;
+    }
+
+    button:hover {
+        background-color  : khaki;
+        position          : relative;
+    }
+
+    button:active {
+        transform         : scale(0.95);
+    }
+
+    button:disabled {
+        background-color  : green;
+        cursor            : not-allowed;
+    }
+
+    .operator {
+        color             : black;
+        background-color  : green;
+    }
+
+    .operator:hover{
+        background-color  : peru;
+    }
+
+    .equal {
+        color             : black;
+        background-color  : cyan;
+        grid-column       : span 1;  /*ikkada span change chesthe =  size change avuthadhi */
+    }
+
+    .clear {
+        color             : white;
+        background-color  : black;
+        grid-column       : span 4; /* ikkada span 4 valla motham coloumn lo 4 buttons occupy chesthadhi*/
+    }
+
+    .decimal {
+        color             : red;
+        background-color  : slategrey;
+    }
+
+    .decimal:hover {
+        background-color: black;
+    }
+
+</style>
+
+<body>
+
+    <div class="calculator">
+    <input type="text" id="project" disabled>
+    
+    <div class="buttons">
+    <!--  ROW 1-->   
+    <button onclick="appendNumber(7)"> 7 </button>
+    <button onclick="appendNumber(8)"> 8 </button>
+    <button onclick="appendNumber(9)"> 9 </button>
+    <button class="operator" onclick="appendOperator('+')"> + </button>
+
+    <!--  ROW 2-->
+    <button onclick="appendNumber(4)"> 4 </button>
+    <button onclick="appendNumber(5)"> 5 </button>
+    <button onclick="appendNumber(6)"> 6 </button>
+    <button class="operator" onclick="appendOperator('-')"> - </button>  
+    
+    <!--  ROW 3-->
+    <button onclick="appendNumber(3)"> 3 </button>
+    <button onclick="appendNumber(2)"> 2 </button>
+    <button onclick="appendNumber(1)"> 1 </button>
+    <button class="operator" onclick="appendOperator('*')"> * </button>
+    
+    <!-- ROW 4 -->
+    <button onclick="appendNumber(0)"> 0 </button>
+    <button class="decimal"  onclick="appendDecimal()"> . </button>
+    <button class="equal"    onclick="calculateResult()"> = </button> 
+    <button class="operator" onclick="appendOperator('/')"> / </button>
+ 
+    <button class="clear" onclick="clearDisplay()"> CD </button>
+    </div>
+    </div>
+
+    <script>
+     
+     let previousInput = '';
+     let currentInput  = '';
+     let operator      = '';
+     let lastOperator  = '';
+    
+     // creating function for appendNumber
+     function appendNumber(number){
+        currentInput += number.toString();
+        updateDisplay(currentInput);
+     }
+
+     //function for appendOperator
+     function appendOperator(op){  
+        
+        /* ikkada current input value check chesthadhi
+           If it is empty, the function stops immediately — because we shouldn’t apply an operator if there’s no number yet.*/
+        if(currentInput === '') return; 
+        if(previousInput !== '') { // ikkada prevoius input and operator undha ledha ani check chesukuntadhi okavela unte result calculate chesukuntadhi
+            calculateResult();
+        }
+        operator = op;
+        previousInput = currentInput;
+        currentInput = '';
+     }
+
+     // function for decimal
+     function appendDecimal(){
+      if(!currentInput.includes('.')) { // ikada input value lo decimal( . ) undha ani check chesukuntadhi
+        currentInput += '.';
+        updateDisplay(currentInput); // dislay lo vasthdi (.)
+      }
+     }
+    
+     // function for calculatResult()
+      function calculateResult(){ // = click chesinappudu jarige function
+        let result;
+        const prev = parseFloat(previousInput);   //user ichevi string inputs so parseFloat vatini decimals loki canvert chesthadhi 
+        const current = parseFloat(currentInput);
+
+        if(isNaN(prev) || isNaN(current)) return; // ichinavi number ah kadha ni check chesthadhi
+
+        switch (operator) {
+            // for + 
+            case '+' :
+                result = prev + current;
+                break;
+            
+            //for -
+            case '-' :
+                result = prev - current;
+                break;
+                
+            // for *
+            case '*' :
+                result = prev * current;
+                break;
+                
+            // for /
+            case '/' :
+                if(current === 0){
+                    alert("you know any maths how a number will be divided by zero");
+                    clearDisplay();
+                    return;
+                }    
+                result = prev / current;
+                break;
+                default :
+                return;
+        }
+      
+
+      currentInput = result.toString();
+      operator     = ' ';
+      previousInput = ' ';
+      updateDisplay(currentInput);
+    }
+      //function for clearDisplay()
+      function clearDisplay(){
+        previousInput = '';
+        currentInput  = '';
+        operator      = '';
+        updateDisplay('');
+      }
+
+      // function for updateDisplay()
+      function updateDisplay(value){
+        document.getElementById('project').value = value;
+      }
+
+    </script>
+</body>
+</html>

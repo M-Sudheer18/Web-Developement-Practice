@@ -1,0 +1,51 @@
+<!-----------      ARRAY.SORT()   ---------------->
+<!-- 1) Array.sort()  --
+<html>
+
+<head>
+    <title> Array.sort() </title>
+</head>
+
+<body>
+    <h1> Array.sort() </h1>
+    <p> sort() method is basically used for to get values in alphabetical order</p>
+    <p id="before sort"></p>
+    <p id="after sort"></p>
+    <script>
+        const games = ["FREE FIRE", "BGMI", "WCC2", "HITWICKET"];
+        document.getElementById("before sort").innerHTML = games.join("<br>");
+        
+        // first order lo vasthdhi
+        games.sort();
+        
+        // ah order decending order lo vasthdhi 
+        games.reverse(); // for reverce order
+        
+        document.getElementById("after sort").innerHTML = games.join("<br>");
+    </script>
+</body>
+</html>-->
+
+<!----------- 2) Array.sorted() and Array.reversed  ---------
+<html>
+    <head>
+        <title>Array.sorted() & Array.reversed()</title>
+    </head>
+    <body>
+        <h1>Array.sorted() & Array.reversed()</h1>
+        <p>sort() and sorted() is basically same but 
+            sort() changes the original array but <br>
+            sorted() creates another array 
+        </p>
+        <p id="tosorted"></p>
+        <p id="toreversed"></p>
+        
+        <script>
+            const cal = ["jan","feb","mar","apr","may"];
+            const sorted = cal.toSorted(); 
+            const reversed = sorted.toReversed();
+            document.getElementById("tosorted").innerHTML = "sorted: " + sorted.join("<br>");
+            document.getElementById("toreversed").innerHTML = "reversed: " + reversed.join("<br>");
+        </script>
+    </body>
+    </html> -->

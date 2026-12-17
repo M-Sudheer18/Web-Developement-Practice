@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+  background: whitesmoke;
+}
+
+/* Header/Blog Title */
+.header {
+  padding: 25px;
+  text-align: center;
+  background: orange;
+}
+
+.header h1 {
+  font-size: 80px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow:hidden;
+  background-color: black;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display:block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration:none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: burlywood;
+  color: black;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: right;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color:bisque;
+  color: black;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Clear floats after the columns */
+.row::after {
+  content: "";
+  display:table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: black;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>TWO GOATS IN WORLD CRICKET</h1>
+  <p>THE GREATEST OF ALL TIME (GOAT) KING KOHLI AND AB MR.360 DE VILLIERS</p>
+</div>
+
+<div class="topnav">
+  <a href="https://wallpaperaccess.com/full/3078918.jpg">Link</a>
+  <a href="https://wallpaperaccess.com/full/2493359.jpg">Link</a>
+  <a href="https://wallpaperaccess.com/full/2615137.jpg">Link</a>
+  <a href="https://wallpaperaccess.com/full/3078999.jpg" style="float:right">Link</a>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h2>VIRAT KING KOHLI</h2>
+      <h5>BORN ON : NOV 5, 1988</h5>
+      <div class="fakeimg" style="height:200px;">Image</div>
+      <p>MY IDOL...</p>
+      <p> He is an Indian international cricketer who plays ODI cricket for the national team and is a former captain in all formats.
+        He is a right-handed batsman and occasional right-arm medium pace bowler. Considered one of the greatest all-format batsmen in the history of cricket, he is called the King, the Chase Master, and the Run Machine for his skills, records and ability to lead his team to victory.</p>
+    </div>
+    <div class="card">
+      <h2>Abraham Benjamin de Villiers</h2>
+      <h5>BORN:17 FEBRUARY, 1984</h5>
+      <div class="fakeimg" style="height:200px;">Image</div>
+      <p>MY IDOL..</p>
+      <p>is a South African former international cricketer. He is regarded as one of the greatest batters of all time.
+         de Villiers was named as the ODI Player of the Year three times during his 15-year international career.
+         He was one of the five Wisden cricketers of the decade at the end of 2019.He began his international career as a wicket-keeper-batter, 
+         but he has most often played only as a batter. He played at various positions in the batting order, but predominantly in the middle-order.</p>
+    </div>
+  </div>
+  <div class="rightcolumn">
+    <div class="card">
+      <h2>ABOUT TWO GOATS</h2>
+      <div class="fakeimg" style="height:100px;">Image</div>
+      <p>The duo are the most successful partnership in IPL history,
+         scoring 3123 runs in 76 innings, averaging 43.98.
+         They have the most century partnerships in IPL history,
+         with 10 to their name. The former Proteas captain in fact,
+         still has the most player of the match awards in RCB history.</p>
+    </div>
+    <div class="card">
+      <h3>Popular Post</h3>
+      <div class="fakeimg"><p>Image</p></div>
+      <div class="fakeimg"><p>Image</p></div>
+      <div class="fakeimg"><p>Image</p></div>
+    </div>
+    <div class="card">
+      <h3>THESE ARE TH ONLY GOATS ACCORDING TO ME</h3>
+      <p>KING AND MR.360</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <h2>Footer</h2>
+</div>
+
+</body>
+</html>

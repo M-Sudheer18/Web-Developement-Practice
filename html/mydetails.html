@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sudheer Muthyala | Portfolio</title>
+  <meta name="description" content="Sudheer Muthyala's Portfolio | Aspiring Software Developer | Full-Stack Intern with projects, skills, and resume." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <style>
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+      scroll-behavior: smooth; 
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f2f5;
+      color: #1a1a1a;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+    body.dark {
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    header {
+      background: linear-gradient(120deg, #2563eb, #1e40af);
+      color: #fff;
+      padding: 40px 20px 20px;
+      text-align: center;
+    }
+    header img {
+      width: 140px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 4px solid #fff;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+    nav {
+      background: #1e40af;
+      text-align: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 1.8rem;
+      color: #1e3a8a;
+      margin-bottom: 10px;
+      border-left: 4px solid #1d4ed8;
+      padding-left: 10px;
+    }
+    ul { margin-left: 20px; }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .dark .card {
+      background: #1e293b;
+    }
+    .card:hover { transform: translateY(-5px); }
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .socials a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 1.5rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #1d4ed8;
+      color: white;
+      border-radius: 8px;
+      margin-top: 15px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .btn:hover { background: #1e40af; }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    .toggle-darkmode {
+      position: fixed;
+      top: 15px;
+      right: 20px;
+      font-size: 1.2rem;
+      background: #1e40af;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <button class="toggle-darkmode" onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+  <header>
+    <img src="myimage.jpg" alt="Sudheer Muthyala">
+    <h1>Sudheer Muthyala</h1>
+    <p>ECE Grad | Aspiring Software Developer | Full-Stack Intern</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/sudheer-muthyala-317180268" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:sudheermuthyala5@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </header>
+  <nav>
+    <a href="#objective">Objective</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#certs">Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <section id="objective">
+      <h2>Career Objective</h2>
+      <div class="card">
+        <p>Driven ECE graduate with a passion for coding and cricket strategy simulations. I aim to build immersive, intelligent applications that make users go “Wow!” — especially in gaming and sports-tech domains like Hitwicket.</p>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <ul>
+          <li>Frontend: HTML, CSS, JavaScript</li>
+          <li>Backend: Python, Java</li>
+          <li>Databases: SQL</li>
+          <li>Frameworks: Flask, Bootstrap</li>
+          <li>UI/UX: Figma, Adobe XD</li>
+          <li>Algorithms: Regression, Dijkstra’s</li>
+        </ul>
+      </div>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <p>B.Tech in Electronics and Communication Engineering – GIET Engineering College</p>
+      </div>
+    </section>
+    <section id="certs">
+      <h2>Certifications</h2>
+      <div class="card grid">
+        <div>✅ Full Stack Internship - IIT T & Blackbuck</div>
+        <div>✅ NPTEL Java Programming</div>
+        <div>✅ SQL - Blackbuck Education</div>
+      </div>
+    </section>
+    <section id="projects">
+      <h2>Project Experience</h2>
+      <div class="card">
+        <p>Contributed to a full-stack web app project during internship. Built frontend using HTML/CSS/JS and integrated backend APIs using Flask. Designed UI mockups and ensured responsive layout.</p>
+      </div>
+    </section>
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <div class="card">
+        <ul>
+          <li>🏏 Won B.Tech Cricket Championship with team</li>
+          <li>🥇 Awarded for Best Performance in Full Stack Internship</li>
+          <li>📚 Consistent Top Performer in Class Projects</li>
+        </ul>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="card">
+        <form action="https://formspree.io/f/yourID" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Sudheer Muthyala. All rights reserved.
+  </footer>
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

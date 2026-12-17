@@ -1,0 +1,179 @@
+<!--  CONTROL STATEMENTS -------------->
+<!-- conditional statements-----
+<html>
+    <head>
+        <title>conditional statements</title>
+    </head>
+    <body>
+        <h1> CONDITIONAL STATEMENTS</h1>
+        
+    <script>
+        function sudheer(){
+        let day = document.getElementById("day").value.toLowerCase();
+        let message = " ";
+        
+        
+        if (day === "monday"){
+        message = "wake up man today is the start of the week day !";
+        } else if (day === "friday"){
+        message = " today we are so close to week end man! ";
+        } else if (day === "sunday"){
+        message = " today is our day damn enjoy the day off..!" ;   
+        } else if (day === "sunset" ){
+        message = "so sunset damn beautiful man !";    
+        } else if (day === "sunrise"){
+        message = "what! ah day man refreshing rises ...!";    
+        } else {
+        message = "its just an another day ...?";
+        }
+    document.getElementById("result").innerHTML = message;
+        }</script>
+    <h2> if & if else & if else if </h2>
+    <input type="text" id="day" placeholder="enter the day or noon(eg: monday or sunrise.... )">
+    <button onclick="sudheer()">TOUCH ME </button>
+    <p id="result"></p>
+    </body>
+</html>-->
+
+
+<!--<html>
+    <head>
+        <title>age checking</title>
+    </head>
+    <body>
+        <h1>age checking </h1>
+        <p>CHECKING THE AGE OF A PERSON WHETHER HIS/HER IS AN ADULT OR NOT?
+            <span id="adult"></span></p>
+        <input type="number" id="age" placeholder="enter your age (eg: 18,19,20...)">
+        <button onclick="agechecking()">click here</button>
+        <script>
+            function agechecking(){
+              let age =  document.getElementById("age").value;
+              if (age < 18){
+                document.getElementById("adult").innerHTML= "you are not an adult " ;
+              } else if (age >=  18){
+                document.getElementById("adult").innerHTML= "you are an Adult!.. " ;
+              } else {
+                document.getElementById("adult").innerHTML= "enter your age damn shit";
+              }
+                
+            }
+            
+        </script>    
+    </body>
+
+    </html>-->
+
+<!--<html>
+    <head>
+        <title>
+            javascript controls
+        </title>
+    </head>
+    
+    <script>
+        function number(){
+            let num = Number(document.getElementById("num").value);
+            let message = "";
+            if (num <= 10){
+                message = "hi hello guruji!";
+            } else if (num <= 100){
+                message = "whats your name darling..!";
+            } else if (num > 100){
+                message = "fuck..? goodbye..!?";
+            } else {
+                message = "enter ah correct number stupid..*";
+            }
+            document.getElementById("result").innerHTML = "so the result for your input is : " + message;
+        }
+    </script>
+    <body>
+        <h1> checking whether given number is below 10 or high</h1>
+        <input type="number" id="num" placeholder="enter the number ?(eg : 1,10,20,59...!)">
+        <button onclick="number()">click here</button>
+        <p> number checking : </p>
+        <p id="result"></p>
+    </body>
+
+</html>-->
+<!--   SWITCH STATEMENT---------
+<html>
+    <head>
+        <title> SWITCH </title>
+    </head>
+    <body>
+    <h1> switch </h1>
+    <p id="demo"></p>
+    <script>
+        let month;
+        switch (new Date().getMonth()){
+            case 0 :
+                month = " jan ";
+            break;
+            case 1 :
+                month = " feb ";
+            break;
+            case 2 :
+                month = " mar ";
+            break;
+            case 3 :
+                month = " apr ";
+            break;
+            case 4 :
+                month = " may ";
+            break;
+            case 5 :
+                month = " jun ";
+            break;
+            case 6 :
+                month = " jul ";
+            break;
+            case 7 :
+                month = " aug ";
+            break;
+            case 8 :
+                month = " sep ";
+            break;
+            case 9 :
+                month = " oct ";
+            break;
+            case 10 :
+                month = " nov ";
+            break;
+            case 11 :
+                month = " dec ";
+        }    
+            document.getElementById("demo").innerHTML ="this month is : " + month;
+        
+        
+    </script>
+    </body>
+</html>-->
+
+<html>
+    <p id="demo"></p>
+    <script>
+        let x = "0";
+        situation = "";
+        switch (x){  //x place lo manam case values apply chesthe manaki situation vasthadhi
+            case 0 :
+                situation = " 0FF ";
+                break;
+            case 1 :
+                situation = " 0N ";
+                break;    
+            case 2 :
+                situation = " NO CHANGE ";
+                break;    
+            default :
+                situation = " NOTHING HERE.. ";
+                    
+        }
+    document.getElementById("demo").innerHTML = situation;
+    </script>
+    </html>
+
+
+
+
+    

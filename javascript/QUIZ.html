@@ -1,0 +1,168 @@
+<html>
+<head>
+    <title> QUIZ </title>
+</head>
+<style>
+    body{
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 10px;
+    color: white;
+    background-color: black;
+}
+ 
+ button{
+    background-color: cyan;
+    color: black;
+    margin: 5px;
+    border: 2px solid magenta;
+    border-radius: 20px;
+    padding: 10px 30px;
+    font-size: 20px;
+ }
+ button:hover{
+    position: relative;
+    color: green;
+    background-color: white;
+    animation: bounce 0.5s;
+ }
+ @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+               transform: translateY(0); 
+            }
+            40%{
+                transform: translateY(-20px);
+            }
+            60%{
+                transform: translateY(-10px);
+            }
+ }
+           
+
+ h1{
+    color: green;
+    text-align: center;
+ }
+ h1:hover{
+    color: red;
+ }
+
+ .question{
+    color: mediumblue;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 60px;
+
+ }
+ #options{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+  
+ }
+ #result{
+    text-align: center;
+    margin: 200px;
+    background-color: cyan;
+    border: 3px solid maroon;
+    border-radius: 80px;
+    font-style: italic;
+    font-size: 20px;
+ }
+ #result:hover{
+    background-color: black;
+    color: white;
+ }
+
+</style>
+
+    <h1> GENERAL KNOWLEDGE QUIZ </h1>
+</body>
+    
+    <div id="quiz-container">
+        <p class="question" id="question"> QUESTIONS : </p>
+        <div id="options">
+           <button onclick="checkAnswer('A')" id="btnA"> A </button>    <br><br>
+           <button onclick="checkAnswer('B')" id="btnB"> B </button>    <br><br>
+           <button onclick="checkAnswer('C')" id="btnC"> C </button>    <br><br>
+           <button onclick="checkAnswer('D')" id="btnD"> D </button>    <br><br>
+    </div>
+    </div>
+    <div id="result"  style="display: none;">
+        <h2> YOUR SCORE : <span id="score"></span></h2>
+    </div>
+    
+
+    <script>
+        // question isthunnam 
+        const questions = [
+            {
+                question      : "Which planet is known as the 'Red Planet'?",
+                options       : ["venus" , "earth" , "mars" , "jupitar"],
+                correctAnswer : "C"
+            },
+            {   
+                 question      : "Who wrote the play Romeo and Juliet?",
+                 options       : [" Charles Dickens" , "William Shakespeare" , "Mark Twain"," Jane Austen"],
+                 correctAnswer : "B"
+            },
+            {
+                 question      : "What is the capital of Australia?",
+                 options       : ["sydney" , "melbourne" , "canberra" , "perth"],
+                 correctAnswer : "C"
+            },
+            {
+                 question      : "In which year did India gain independence from British rule?",
+                 options       : ["1987", "1997", "1947", "1967" ],
+                 correctAnswer : "C"
+            },
+            {
+                 question      :" Which gas do plants absorb from the atmosphere for photosynthesis?", 
+                 options       :["oxygen", "nitrogen", "carbon dioxide", "methane"],
+                 correctAnswer : "C"
+            },
+            {
+                 question       :"How many players are there in a standard cricket team?",
+                 options        : ["13", "16" ,"10", "11"],
+                 correctAnswer  : "D"
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        // function to diplay question
+        function displayQuestion(){
+            const q = questions[currentQuestionIndex];
+            document.getElementById("question").textContent = q.question;
+            const button = document.querySelectorAll("button");
+            button.forEach((button , index) => {
+                button.textContent = q.options[index];
+            });
+        }
+
+        function checkAnswer(answer){
+            const correctAnswer = questions[currentQuestionIndex].correctAnswer;
+            if(answer === correctAnswer){
+                score++;
+            }
+
+            currentQuestionIndex++;
+            if(currentQuestionIndex < questions.length){
+                displayQuestion();
+            } else {
+                showResult();
+            }
+            }
+             
+            function showResult(){
+             document.getElementById("quiz-container").style.display = "none";
+             document.getElementById("result").style.display = "block";
+             document.getElementById("score").textContent = score + " / " + questions.length;
+            }
+
+            displayQuestion();
+</script>
+</html>

@@ -1,0 +1,141 @@
+
+<!--  the car status through abstraction in oops concept javascript  --
+<html>
+    <head>
+        <title> ABSTRACTION </title>
+    </head>
+    <body>
+        <h1>Abstraction  </h1>
+        <p> abstraction is basically about hiding the backend process and simplify the code</p>
+        
+        <ul>
+             <li> private methods and properties </li>
+             <li> abstract classes using parent </li>
+             <li> interfaces </li>
+             
+        </ul>
+    
+        <button onclick="startcar()">startcar</button>
+        <button onclick="stopcar()">stopcar</button>
+
+        <div class="car-info"
+            id="carstatus"> car status : OFF
+        </div>
+
+    <script>
+        
+        // car object with function
+        class Car{
+         #isRunning 
+        
+        constructor( brand , model ){
+            this.brand = brand;
+            this.model = model;
+            this.#isRunning = false;
+        }
+            start()  {
+                if(!this.#isRunning){
+                    console.log(`so ${this.brand} ${this.model} is now started ....`);
+                    this.#isRunning = true;
+                } else {
+                    console.log(`so ${this.brand} ${this.model} is already running...`);
+                }   
+              }
+              stop() {
+                if(this.#isRunning){
+                    console.log(`so ${this.brand} ${this.model} is stopping ....!` );
+                    this.#isRunning = false;
+                } else {
+                    console.log(`so ${this.brand} ${this.model} is already off....!`);
+                }
+              };
+              getstatus() {
+                return this.#isRunning ? "Running": "OFF";
+              };
+        
+    }
+
+            // creating an object 
+            const myCar = new Car("Ferrari" , "G36");
+
+            //function to startcar()
+            function startcar() {
+                myCar.start();
+                document.getElementById("carstatus").innerHTML = `car status : ${myCar.getstatus()}`;
+            }
+            
+            //function to stopcar()
+            function stopcar(){
+                myCar.stop();
+                document.getElementById("carstatus").innerHTML = `car status : ${myCar.getstatus()}`;
+            }
+
+            </script>
+    </body>
+</html>-->
+
+<html>
+    <head>
+        <title>abstraction</title>
+    </head>
+  <body>
+    <h1> ABSTRACTION </h1>
+    <p> mobile is designing? or completed designing?</p>
+    <div class="mobile-info" id="mobiledesign">MOBILE DESIGNING</div>
+
+
+    <button onclick="make()">START</button>
+    <button onclick="done()">STOP</button>
+  </body>  
+  <script>
+
+    class mobile{
+        #isDesigning
+
+        constructor ( brand , model ){
+           this.brand = brand;
+           this.model = model;
+           this.#isDesigning = false;
+        }
+        start(){
+            if(!this.#isDesigning){
+                console.log(`so ${this.brand} ${this.model} making process is started...`);
+                this.#isDesigning = true;
+            } else{
+                console.log(`so ${this.brand} ${this.model} is already started and process is running...` );
+            }
+        }
+            stop(){
+                if(this.#isDesigning){
+                   console.log(`so ${this.brand} ${this.model} making process is completed...`);
+                   this.#isDesigning = false;
+                } else {
+                    console.log(`so ${this.brand} ${this.model} already completed designing...`);
+                }
+            };
+          getstatus(){
+            return this.#isDesigning ? "designing in process " :" designing is completed ";
+          };
+        }
+
+        //creating object
+        const myMobile = new mobile( "REDMI" , "note 12 pro");
+        
+        // function to make()
+        function make(){
+            myMobile.start();
+                document.getElementById("mobiledesign").innerHTML = `mobile status : ${myMobile.getstatus()}`;
+            }
+
+        // function to done()
+        function done(){
+            myMobile.stop();
+            document.getElementById("mobiledesign").innerHTML = `mobile status: ${myMobile.getstatus()}`;
+        }
+        
+        
+  </script>
+</html>
+            
+        
+        

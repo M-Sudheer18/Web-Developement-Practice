@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sudheer Muthyala | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f2f5;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(120deg, #2563eb, #1e40af);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      animation: fadeIn 0.8s ease-in;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: #1e3a8a;
+      margin-bottom: 10px;
+      border-left: 4px solid #1d4ed8;
+      padding-left: 10px;
+    }
+
+    ul { margin-left: 20px; }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .socials a {
+      margin-right: 15px;
+      color: #1d4ed8;
+      font-size: 1.5rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #1d4ed8;
+      color: white;
+      border-radius: 8px;
+      margin-top: 15px;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sudheer Muthyala</h1>
+    <p>ECE Grad | Aspiring Software Developer | Full-Stack Intern</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/sudheer-muthyala-317180268" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:sudheermuthyala5@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Career Objective</h2>
+      <div class="card">
+        <p>Driven ECE graduate with a passion for coding and cricket strategy simulations. I aim to build immersive, intelligent applications that make users go “Wow!” — especially in gaming and sports-tech domains like Hitwicket.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <ul>
+          <li>Frontend: HTML, CSS, JavaScript</li>
+          <li>Backend: Python, Java</li>
+          <li>Databases: SQL</li>
+          <li>Frameworks: Flask, Bootstrap</li>
+          <li>UI/UX: Figma, Adobe XD</li>
+          <li>Algorithms: Regression, Dijkstra’s</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="card">
+        <p>B.Tech in Electronics and Communication Engineering – GIET Engineering College</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="card grid">
+        <div>✅ Full Stack Internship - IIT T & Blackbuck</div>
+        <div>✅ NPTEL Java Programming</div>
+        <div>✅ SQL - Blackbuck Education</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Project Experience</h2>
+      <div class="card">
+        <p>Contributed to a full-stack web app project during internship. Built frontend using HTML/CSS/JS and integrated backend APIs using Flask. Designed UI mockups and ensured responsive layout.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Hitwicket?</h2>
+      <div class="card">
+        <p>Hitwicket is where cricket meets code. I love strategy-based games, and combining that with my tech skills makes me excited to be part of something truly engaging and global.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resume</h2>
+      <div class="card">
+        <a class="btn" href="Sudheer_Muthyala_Resume.pdf" download>Download My Resume</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Sudheer Muthyala. All rights reserved.
+  </footer>
+
+</body>
+</html>

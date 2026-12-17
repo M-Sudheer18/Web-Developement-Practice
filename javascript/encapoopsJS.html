@@ -1,0 +1,114 @@
+<html>
+    <head>
+        <title>
+              ENCAPSULATION 
+        </title>
+    </head>
+  <body>
+    <h1>  ENCAPSULATION OF OOPS IN JAVASCRIPT </h1> 
+    <p> encapsulation is basically used to binding the both data(variable)
+         and methods (functions) and also hides implementation </p>
+
+
+         <label for="name"> NAME : </label>
+         <input type="text" id="name" placeholder="enter your name(eg:sudheer..)">
+
+         <label for="age"> AGE : </label>
+         <input type="number" id="age" placeholder="enter your age(eg: 20..)">
+
+         <label for="education"> EDUCATION : </label>
+         <input type="text" id="education" placeholder="enter your education(eg: btech)">
+
+
+         <button onclick="persondetails()"> DETAILS </button>
+         <button onclick="displayperson()"> AGE </button>
+         <button onclick="personstatus()">EDUCATION </button>
+
+         <div class="person-info" id="encapsulation">
+            encapsulation in OOPS:</div>
+         <p id="encapsulation1"></p>   
+    </body>  
+
+    <script>
+        
+        // class keyword
+        class Person{
+             #name
+             #age
+             #education
+
+            constructor( name , age , education ){
+                this.#name = name;
+                this.#age =  age;
+                this.#education = education; 
+            }
+
+            getName(){
+               return this.#name;
+            }
+
+            getAge(){
+                return this.#age;
+            }
+            getEducation(){
+                return this.#education;
+            }
+            setName(name){
+                this.#name = name;
+            }
+            setEducation(education){
+                this.#education = education;
+            }
+            setAge(age){
+                if(age >= 0){
+                this.#age = age; 
+            }  else {
+                console.log("invalid age ");
+            }
+        } 
+    }
+
+       
+        let personinfo = null; // object ivvatledhu okavela isthe
+       // const personinfo = new Person ("sudheer" , 20 , "Btech");
+     
+        //creating function for persondetails() 
+        function persondetails(){
+           const name = document.getElementById("name").value;
+           const age  = parseInt ( document.getElementById("age").value);
+           const education = document.getElementById("education").value;
+
+           console.log("NAME : " , name  );
+           console.log("AGE" , age );
+           console.log("EDUCTION" , education);
+             
+           if(name && !isNaN(age) && education ){
+               personinfo = new Person( name , age , education); // here we created object
+
+              /*personinfo.setName(name);
+              personinfo.setAge(age);
+              personinfo.setEducation(education);*/
+
+              alert("your details are updated");
+           } else {
+              alert("you entered invalid details");
+           }
+        }
+
+        // creating function for displaystatus()
+         function displayperson(){
+            if(personinfo){
+            const details = `Name : ${personinfo.getName()} <br> Age : ${personinfo.getAge()}  `;
+            document.getElementById("encapsulation").innerHTML = details; 
+        }
+    }
+
+        // creating function for personstatus()
+        function personstatus(){
+            if(personinfo){
+            const education = `Education : ${personinfo.getEducation()}`;
+            document.getElementById("encapsulation1").innerHTML = education;
+        }
+    }
+    </script>
+</html>

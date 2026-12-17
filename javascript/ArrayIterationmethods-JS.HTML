@@ -1,0 +1,111 @@
+<!----- ITERATION METHODS IN ARRAY-------------------------->
+<!----- 1) Array.forEach()  -----
+<html>
+    <head>
+        <title> Array iteration methods </title>
+    </head>
+    <body>
+        <h1> Array.forEach() </h1>
+        <p> here we can use join() to get : <br> <span id="foreach"></span></p>
+        
+        <script>
+            const num = [2,4,8,16,32,64,128,256];
+            let num1 = " ";
+            
+            num.forEach(myFunction);
+            document.getElementById("foreach").innerHTML = num1 ;
+            function myFunction(value,index,Array){
+                     return num1 += value + "<br>";
+            }
+            </script>
+    </body>
+</html> -->
+
+<!--   2) map()--------
+<html>
+    <h1>creates an array and performing a value on every array element</h1>
+    <p>in this it do some operation on each element present in array : <br>
+    <span id="map"></span> </p>
+     <script>
+        const num = [2,4,8,16,32,64,128,256];
+        const num1 = num.map(myFunction);
+        document.getElementById("map").innerHTML = num1 . join("<br>");
+        function myFunction(value,index,array){
+            return  value * 3;
+        }
+     </script>
+    </html>--->
+
+<!--     3) flatMap()  -------    
+<html>
+    <h1>FLATMAP() : </h1>
+    <p> in this array we get both x and x + * / - value 
+        like create array and also original array : <br>
+        <span id="flatmap"></span>    </p>
+    <script>
+        const num = [8,6,8,8,1,6,2,2,7,4];
+        const num1 = num.flatMap(x => [x , x*100]);
+        document.getElementById("flatmap").innerHTML = num1.join("<br>");
+    </script>    
+        </html>-->
+        
+<!--   4) filter ()  ------        
+<html>
+    <h1> Array.filter() : </h1>
+    <p> filter used to get the all value in array if we want 
+        value is greater than 17 the we get all value above 17 present in the array : <br>
+        <span id="filter"></span>
+    </p>
+    <script>
+        const num = [22,33,44,55,23,24,25,66,78,89,45,35,26,69];
+        const filter = num.filter(myFunction);
+        document.getElementById("filter").innerHTML = filter.join("<br>");
+        function myFunction(value,index,Array){
+            return value > 45;
+        }
+    </script>
+</html>-->
+
+<!--  5) reduce()  --------
+<html>
+    <h1>Array.reduce() </h1>
+    <p> in this method we get operations on elements present 
+        in the array like all are * + / - like these : <br>
+        <span id="reduce"></span>
+    </p>
+    <script>
+        const num = [22,33,44,55,23,24,25,66,78,89,45,35,26,69];
+        const reduce = num.reduce(myFunction);
+        document.getElementById("reduce").innerHTML = "the total value = " + reduce ;
+        function myFunction(total,value){
+            return total * value;
+        }
+    </script>
+</html>--->
+
+<!--   6) from() --------
+   <html>
+    <h1> Array.from() </h1>
+    <p id="from"></p>
+    <script>
+        const alpha = Array.from("ABCDEFG,HIJKLMN");
+        document.getElementById("from").innerHTML = alpha; 
+    </script>
+   </html>-->
+
+<!--    7) keys()   --------->   
+<html>
+    <h1>Array.key()</h1>
+    <p> this method is just that array elements are keys 
+        <span id="key"></span>
+    </p>
+    <script>
+        const games = ["free fire","bgmi","wcc2","wcc3","hitwicket"];
+        const key = games.keys();
+        let keys = " ";
+        for ( let x of key){
+            keys += x+ "<br>"
+        }
+        document.getElementById("key").innerHTML = keys;
+    </script>
+    </html>   

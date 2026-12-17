@@ -1,0 +1,99 @@
+<!--<html>
+    <head> 
+        <title>function </title>
+    </head>
+    <body>
+        <h1>FUNCTION IN JAVASCRIPT</h1>
+        <p id="sudheer"></p>
+    <script>
+        function myFunction(p1 , p2 ){
+            return p1 + p2 
+           
+        
+        }
+        let result =myFunction(3,4);
+        document.getElementById('sudheer').innerHTML = result;
+
+    </script>
+    </body>
+</html>-->
+
+    <!--manam inkokala kuda function use cheyyachu
+<html>
+     <h1>function</h1>
+     <p id="demo"></p>
+     <script>
+        let x=myFunction(2,8)
+        document.getElementById('demo').innerHTML = x;
+        function myFunction(a,b){
+            return b / a;
+        }
+        </script>
+</html>-->
+
+<html>
+    <head>
+        <title>example for function thrrough forms</title>
+    </head>
+    
+    <script>
+        // function for greet to user through their data
+        function greetUser(){
+            var name = document.getElementById("name").value;
+            if (name) {
+                alert("hey !hello," + name + "!");    
+            } else {
+                alert("please enter your name" + "?");
+            }
+        }
+        function cantactDetails(){
+            var mobile = document.getElementById("mobile").value;
+            if (mobile){
+                alert("THANK YOU FOR GIVING YOUR CONTACT DETAILS : "+ mobile +"!");
+            } else {
+                alert("please enter you cantact details"+"?");
+            }
+        }
+        
+        // javascript function to add number
+        function addNumber(){
+            var num1 = parseInt( document.getElementById("num1").value);
+            var num2 = parseInt( document.getElementById("num2").value);
+            var sum = num1 + num2 ;
+            document.getElementById("result").innerHTML = "answer = " + sum ;
+        }
+        </script>
+        <body >
+            <style>
+            body{
+                color: white;background-color: black;
+            }
+            </style>
+            <!--ikkada manam form usergreet ki ichukunnam-->
+            <h1> form for greet user</h1>
+            <label for="name">ENTER YOUR NAME : </label>
+            <input type="text" id="name">
+            <button onclick="greetUser()">GREET</button>
+            <br> <br> 
+            
+            <!--ikkada cantact details ki form ichukunnam-->
+            <h1>form for contact details</h1>
+            <label for="mobile">ENTER YOUR MOB NUMBER : </label>
+            <input type="number" id="mobile">
+            <button onclick="cantactDetails()">submit</button>
+
+            <br> <br> <br>
+            <!--idhi numbers ki add cheyyataniki ichukunnam-->
+            <h1> form for add number</h1>
+            <label for="num1">ENTER YOUR NUMBER :  </label>
+            <input type="number" id="num1"> <br>
+            <label for="num2">ENTER YOUR NUMBER : </label>
+            <input type="number" id="num2"><br>
+            <button onclick="addNumber()">ADD NUMBER</button>
+
+             <p id="result">  </p>
+        </body>
+</html>
+
+     
+

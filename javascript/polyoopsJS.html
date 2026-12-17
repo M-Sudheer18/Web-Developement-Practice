@@ -1,0 +1,65 @@
+<html>
+
+<head>
+    <title> POLYMORPHISM </title>
+</head>
+
+<body> 
+    <h1> POLYMORPHISM OF OOPS IN JAVASCRIPT </h1>
+    <div id="poly"> 
+        polymorphism is basically the meaning of calling a class by
+        soo many ways which polymorphism is prefer or easy to use..
+    </div>
+    <h2> IT HAS TWO TYPES </h2>
+    <h3>
+        <ul> METHOD OVERRIDING </ul>
+        <ul> METHOD OVERLOADING </ul>
+    </h3>
+       <script>
+
+       // parent class create chesthunam
+       class Animal {
+        constructor(name){
+            this.name = name;
+        }
+        speak(){
+            return `${this.name} making noice heavily..!`;
+        }
+       }
+
+       // child class create chesthunam from parent class
+        class Dog extends Animal{
+            constructor( name ){
+                super(name);
+            }
+            speak(){
+              return `${this.name} is just started barking already.!`;
+            }
+        }
+        class Cat extends Animal{
+            constructor(name){
+                super(name);
+            }
+              speak(){
+                return ` ${this.name} Meow..?`;
+              }
+        }
+
+        // function call chesthunnam 
+         function makeSound(Animal){
+            return Animal.speak();
+         }
+        
+        //object create chesthunam  
+        const myDog = new Dog("maddy");
+        const myCat = new Cat("kitty");
+        
+        // output diplay chesukovataniki
+         
+       const output = ` <br><br> ${makeSound(myDog)} 
+                        <br><br> ${makeSound(myCat)}`;  
+       document.getElementById("poly").innerHTML += output;
+    
+    
+       </script>
+</html>

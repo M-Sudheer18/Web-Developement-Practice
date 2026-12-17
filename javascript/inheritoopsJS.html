@@ -1,0 +1,141 @@
+<!--------    INHERITANCE   -------------------------->
+<!--<html>
+    <head>
+        <title>inheritance in oops concept javascript </title>
+    </head>
+    <body>
+        <div>   <h>
+                   INHERITANCE 
+                </h>
+                <p> inheritance is basically known 
+                    as the taking methods and properties from 
+                    parent(super) class to child class by using 
+                     "extends" keyword... 
+                </p>
+        
+        <h2> INHERITANCE : </h2>
+        <p id="inherit"></p>
+
+        </div>
+        
+        <script>
+        
+        // creating class 
+        class Animal {
+            constructor( name ){
+                this.name = name;
+            }
+            speak(){
+                return `${this.name} making a sound ..!`;
+            }
+           
+        }
+         
+        class Dog extends Animal {
+            constructor( name , breed ){
+                
+                //take name from parent class
+                super(name);
+                this.breed = breed;
+            } 
+            speak(){
+                return `${this.name} is barking ..!`;
+            }
+            fetch(){
+                return `${this.name} is fetching for the ball..!`;
+            }
+        }
+
+        //creating the object for class
+        const myDog = new Dog ( "kit" , "dobbermann" );
+
+        const output = document.getElementById("inherit");
+        output.innerHTML = `
+        <p> <strong> NAME : </strong> ${myDog.name} </p> <br>
+        <p> <strong> BREED : </strong> ${myDog.breed} </p> <br>
+        <p> <strong> SPEAK : </strong> ${myDog.speak()}</p> <br>
+        <p> <strong> FETCH : </strong> ${myDog.fetch()}</p> <br>
+         `;
+        </script>
+    </body>
+</html>-->
+
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>
+             INHERITANCE
+    </title>
+</head>
+<body>
+    <h1> INHERITANCE </h1>
+    <div id="one"> 
+        <p> THE CAR DETAILS: </p>
+    </div>
+
+     <label for="brand"> BRAND NAME : </label>
+     <input type="text" id="brand" placeholder=" enter details of your car">
+
+     <label for="model"> MODEL NAME : </label>
+     <input type="text" id="model" placeholder="enter model details">
+   
+     <button onclick="carName()"> ENTER BRAND </button>
+     <button onclick="modelName()"> ENTER MODEL </button>
+</body>
+  <script>
+         // parent class
+         class Vehicle {
+           constructor( brand ){
+            this.brand = brand; 
+           }
+           start(){
+             return `${this.brand} is now started desiging car..!`;
+           }
+         }
+          // child class 
+         class Car extends Vehicle{
+            constructor( brand , model ){
+
+                super(brand);
+                this.model = model;
+            }
+            start(){
+                return `${this.brand} ${this.model} is ready to roar ...!`;
+            }
+            fetch(){
+                return `${this.brand} ${this.model} is fetching for amazing driver to handle ..!`;
+            }
+         }
+
+         let myCar = null; // object isthunam but value direct ga ivvatledhu
+
+         function carName(){
+            
+            const brand = document.getElementById("brand").value;
+            const model = document.getElementById("model").value;
+            
+
+            console.log("BRAND : " , brand );
+            console.log("MODEL : " , model );
+
+            if(brand && model){
+                 myCar = new Car ( brand , model );
+                
+                alert("thanks for your car details");
+            } else {
+                alert("please enter your car details sir..?");
+            }
+         }
+
+         function modelName(){
+             if(myCar){
+                const details = `BRAND : ${myCar.brand} <br><br> MODEL : ${myCar.model}
+                        <br><br> START : ${myCar.start()} <br><br> FETCH : ${myCar.fetch()} <br> <br>`;
+                document.getElementById("one").innerHTML = details;     
+             } else {
+                alert("please enter details sir..?")
+             }
+         }
+
+  </script>
+</html>

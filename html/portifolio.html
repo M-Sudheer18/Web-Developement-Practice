@@ -1,0 +1,79 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Target, Code, Gamepad2 } from "lucide-react";
+
+const About = () => {
+  return (
+    <section id="about" className="py-20 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+            About Me
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            Passionate developer with a unique blend of technical skills and creative thinking
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {/* Career Objective */}
+          <Card className="group hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 animate-fade-in">
+            <CardContent className="p-8 text-center">
+              <div className="w-16 h-16 bg-hero-gradient rounded-full flex items-center justify-center mx-auto mb-6 group-hover:animate-glow-pulse">
+                <Target className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-4 text-foreground">Career Vision</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Driven ECE graduate with a passion for coding and cricket strategy simulations. 
+                I aim to build immersive, intelligent applications that make users go "Wow!"
+              </p>
+              <div className="mt-6">
+                <Badge variant="secondary" className="mr-2">Full-Stack</Badge>
+                <Badge variant="secondary">Problem Solver</Badge>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Technical Focus */}
+          <Card className="group hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <CardContent className="p-8 text-center">
+              <div className="w-16 h-16 bg-skill-gradient rounded-full flex items-center justify-center mx-auto mb-6 group-hover:animate-glow-pulse">
+                <Code className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-4 text-foreground">Technical Excellence</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Specializing in full-stack development with expertise in modern web technologies. 
+                Experienced in building responsive, user-friendly applications.
+              </p>
+              <div className="mt-6">
+                <Badge variant="secondary" className="mr-2">React</Badge>
+                <Badge variant="secondary" className="mr-2">Python</Badge>
+                <Badge variant="secondary">JavaScript</Badge>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Gaming & Innovation */}
+          <Card className="group hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <CardContent className="p-8 text-center">
+              <div className="w-16 h-16 bg-hero-gradient rounded-full flex items-center justify-center mx-auto mb-6 group-hover:animate-glow-pulse">
+                <Gamepad2 className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-4 text-foreground">Gaming Innovation</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Particularly interested in sports-tech domains like Hitwicket, combining my 
+                love for cricket with cutting-edge technology and game design.
+              </p>
+              <div className="mt-6">
+                <Badge variant="secondary" className="mr-2">Game Design</Badge>
+                <Badge variant="secondary">Sports Tech</Badge>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;

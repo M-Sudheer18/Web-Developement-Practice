@@ -1,0 +1,138 @@
+<!-- control statements ---------------------->
+<!--looping statements-------->
+<!--FOR LOOP--------->
+<!--<html>
+    <head>
+        <title> Looping statements </title>
+    </head>
+    <body>
+        <h1>for loop</h1>
+        <script>
+            for (let i = 1 ; i <= 5; i++){
+              console.log("iteration number : " + i);
+            }
+        </script>
+    </body>
+</html>-->
+
+<!--   FOR LOOP   -------------
+<html>
+    <head>
+        <title>FOR LOOP </title>
+    </head>
+<body>
+    <h1>FOR LOOP </h1>
+    <p> in for we get loop at only specific number of times : <br> <span id="demo"></span></p>
+<script>
+    const games = ["free fire" , "bgmi" , "wcc2" , "hitwicket" , "wcc3" , "others"];
+    
+    let text = "";
+    for(let i = 0 ; i <= 5 ; i++ ){
+     text += games[i] + "<br>";
+    }
+    document.getElementById("demo").innerHTML = text;
+</script>
+</body>
+</html>-->
+
+<!--   WHILE LOOP   ------------
+<html>
+    <head>
+        <title> while loop </title>
+    </head>
+  <body>
+    <h1> WHILE LOOP </h1>
+    <p id="while"></p>
+    <script>
+    text ="";
+    let i = 1;
+    while (i < 6){
+        text += "<br> the number is = " + i ; 
+        i++;
+    }  
+    document.getElementById("while").innerHTML = text;
+    </script>
+  </body>
+</html> -->
+
+<!--   DO WHILE LOOP   ------
+<html>
+    <head>
+        <title> do while loop</title>
+    </head>
+    <body>
+        <h1>DO WHILE LOOP IN JAVASCRIPT</h1>
+        <p> it is also one of the loop in constrol statements of JAVASCRIPT
+            <span id="dowhile"></span> </p>
+    <script>
+        let loop = "";
+        let i = 0;
+        
+        do {
+            loop += "<br>the number is = " + i;
+            i++;
+        }
+        while (i < 20);
+        document.getElementById("dowhile").innerHTML = loop;    
+        
+    </script>
+    </body>
+</html>-->
+
+
+<!-- examples ------>
+
+<!--<html>
+    <head>
+        <title> EXAMPLES FOR LOOP </title>
+    </head>
+    <body>
+        <h1>LOOP </h1>
+        <p>(1) for loop : <span id="for"></span> </p>
+    <script>
+        let text = "";
+        for(let i = 1; i <= 28; i++){
+            text += "<br>iteration number  = " +i;
+            
+        }
+        document.getElementById("for").innerHTML = text ;
+    </script>
+    </body>
+</html>-->
+
+<!--<html>
+    <head>
+        <title>while loop</title>
+    </head>
+    <body>
+        <h1> WHILE LOOP</h1>    
+        <p> in this method is done(loop) until the condition id true
+            <span id="whileloop"></span>
+        </p>
+        <script>
+            const mob = ["redmi","iphone","samsung","realme","oppo","infinix"];
+            let i = 0;
+            text = "";
+            while (mob[i]){
+                text +="<br>"+ mob[3]; i++ ; //ikkada mob[i] i = value lo ichndhi loop avuthundhi
+            }
+            document.getElementById("whileloop").innerHTML = text;
+        </script>
+    </body>
+</html>-->
+
+<html>
+    <body>
+        <h1>do while loop </h1>
+        <p id="do"></p>
+    </body>
+    <script>
+        const cric =  ["abd","virat","bumrah","starc","salt","rohit"];
+        find = "";
+        let i = 0;
+        do {
+          find += "<br>" + cric[4]; i++;
+        }while (cric[i]);
+        document.getElementById("do").innerHTML = find;
+    </script>
+</html>

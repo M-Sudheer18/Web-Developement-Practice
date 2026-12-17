@@ -1,0 +1,136 @@
+<!--jumping statements ---->
+<!-- break-->
+
+<!--<html>
+<body>
+    <h1> jumping statements</h1>
+    <p> in jumping statements we have three types </p>
+    <ul> <li>break</li> 
+         <li>continue</li>
+         <li>return</li>
+    </ul>
+    <h2>1) BREAK </h2>
+    <p id="demo"></p>
+    
+    <script>
+        let text = "";
+        for (let i = 0; i <= 6; i++){
+            if (i == 5){
+                break;
+            }
+            text += "<br>the result is : " +i;
+        }
+        document.getElementById("demo").innerHTML = text;
+        </script>
+</body>
+</html>
+
+<html>
+    <h2>2) CONTINUE  </h2>
+    <p id="continue"></p>
+    <script>
+        text = "";
+        for (let i = 0; i <=6; i++){
+            if( i===3 ){
+                continue;
+            }
+            text += "<br> here 3 will be skipped : " +i;
+        }
+        document.getElementById("continue").innerHTML = text;
+    
+    </script>
+</html>
+
+<html>
+    <h2> 3) RETURN </h2>
+    <p id="return"></p>
+    <script>
+        let a = 4;
+        let b = 6;
+        
+        function add(a,b){
+            return a+b;
+        }
+        let result = "the output value : " + (a + b);
+        document.getElementById("return").innerHTML = result;
+    </script>
+</html>-->
+
+
+<!--      another ------------->
+<html>
+    <head>
+        <title>
+            jumping statements 
+        </title>
+    </head>
+    <body>
+        <h1>JUMPING STATEMENTS IN JAVASCRIPT </h1>
+        <p>jumping statements are used to jump from one block of code to another block 
+            of code using three types of keywords 
+            <ul>
+                <li> BREAK </li>
+                <li> CONTINUE </li>
+                <li> RESULT </li>
+            </ul><span id="jump"></span></p>
+        <script>
+          
+
+          // example for break
+          function breakExample(){
+         //   let output = "";
+            for (i = 0; i <= 9; i++){
+                if (i == 6){
+             output += "here we get the break at : " +i;
+             break; //break avuthadhi 
+            }
+            output += "i = " +i + "<br>";
+          }
+            return output;
+          }
+          
+        
+
+        // CONTINUE EXAMPLE 
+        function continueExample(){
+            let i = 0;
+            let output = "";
+            while(i <= 9){
+                if (i == 4){
+                    output += "continue : here value skipped : " +i +"<br>";
+                     i++;
+                    continue; // it continue after skipping that value
+                }
+                output += "i ="+i + "<br>";
+                i++;     
+            }
+            return output;
+        }
+        
+
+        // RETURN EXAMPLE 
+        function returnExample(){
+            let output = "";
+            for(i = 0; i <= 9; i++){
+             if(i == 6){
+                return "here the value is : "+i;
+             }
+            }
+             return "here we get the value without using return";
+          }
+        
+    // COMBINIG OUTPUT :
+    let output = "";
+    output += breakExample();
+    output += "<br>";
+    output += continueExample();
+    output += "<br>"; 
+    output += returnExample();
+    
+    document.getElementById("jump").innerHTML = output;
+        
+        </script>
+</body>
+</html>    
+
+

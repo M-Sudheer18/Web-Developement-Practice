@@ -1,0 +1,101 @@
+
+
+<html>
+    <head>
+        <title> EXAMPLE FOR LOOPING STATEMENTS </title>
+    <style>
+        body{
+            color: white; 
+            background-color: black;
+            text-align: center;
+        }
+        ul{
+            color: red ;
+            background-color: white;
+            font-style:italic;
+            border: 3px solid greenyellow ;
+            border-radius: 30px;
+            word-spacing: 5px;
+            margin-left:   500px;
+            margin-right: 500px;
+            padding: 50px;
+            text-align: center;
+            float:none;
+            cursor:crosshair;
+            animation: 2s alternate; 
+            z-index : 1;
+            filter: blur(1px);
+            
+        }
+        
+    </style>
+    </head>
+    <body>
+        <h1> LOOPS : 
+            <ul> 
+                <li> FOR LOOP </li>
+                <li> WHILE LOOP </li>
+                <li> DO WHILE LOOP </li>
+            </ul>
+        </h1>
+        
+         <!--for loop ki-->
+         <h2> FOR LOOP : </h2>
+         <ul id="for"></ul>
+        
+        <!--while loop ki-->
+         <h2> WHILE LOOP </h2>
+         <ul id="while"></ul>
+
+        <!-- do while loop ki -->
+         <h2> DO WHILE LOOP </h2>
+         <ul id="do"></ul>
+      
+    <script>
+        // FOR LOOP ...
+        const forloop = document.getElementById("for");
+        for(i = 0; i <= 8; i++){
+            const li = document.createElement("li");
+            li.textContent = "for loop : " + i;
+            forloop.appendChild(li);
+            
+        }     
+
+        // WHILE LOOP ...
+        const whileloop = document.getElementById("while");
+        let count = 0;
+        while (count <= 18){
+            const li = document.createElement("li");
+            li.textContent = "while loop : " + count;
+            whileloop.appendChild(li);
+            count++;
+        }
+
+        //do while loop...
+        const dowhileloop = document.getElementById("do");
+        let list = 0;
+        do {
+            const li = document.createElement("li");
+            li.textContent = "do while loop = " +list;
+            dowhileloop.appendChild(li);
+            list++;
+        } while (list < 28);
+        </script>
+    </body>
+</html>
+
+
+<html>
+    <body>
+    <h1> hi hello sudheer</h1>
+    <p id="loops"></p>
+    <script>
+     const games = ["ff","bgmi","wcc2","wcc3","gta5"];   
+     let text = "";
+     
+     for (i = 0; i <= games.length; i++){
+        text += "<br>" + games[i] +i; 
+     }
+     document.getElementById("loops").innerHTML = text;
+    </script>
+    </html>

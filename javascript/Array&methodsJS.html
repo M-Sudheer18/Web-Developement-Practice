@@ -1,0 +1,181 @@
+<!--<html>
+    <head>
+        <title> arrays in javascript </title>
+    </head>
+    <body>
+        <h1> ARRAYS IN JAVASCRIPT </h1>
+        <p id="demo"></p>
+           <p> array in javascript is a special
+            variable that can hold or store multiple value in it</p>
+            <script>
+                let cricketers = ["ABD","VIRAT KOHLI","MS DHONI","ROHIT SHARMA"
+                    ,"BUMRAH","BHUVANESWAR KUMAR"];
+                document.getElementById("demo").innerHTML=cricketers;
+                </script>
+    </body>
+</html>-->
+
+
+<!--<html>
+    <head>
+        <title> arrays in javascript </title>
+    </head>
+    <body>
+        <h1> ARRAYS IN JAVASCRIPT </h1>
+        <p id="demo"></p>
+          <p>  arrays are widely used to store collection of data such 
+                     as "list of names", "number" and also objects</p>
+        
+            <script>
+                const cricketers =new Array("ABD","VIRAT KOHLI","MS DHONI","ROHIT SHARMA",
+                    "BUMRAH","BHUVANESWAR KUMAR","FOOTBALL","VOLLEY BALL");
+                document.getElementById("demo").innerHTML=cricketers[0];
+                </script>
+    </body>
+</html>-->
+<!------------------------------------------------------------------>
+
+   <!--manaki kavalisindhi ela change chesukovali ani ikkada like
+   particular ga ah okka word or alse alaa
+
+<html>
+    <head>
+        <title> arrays in javascript </title>
+    </head>
+    <body>
+        <h1> ARRAYS IN JAVASCRIPT </h1>
+        <p id="demo"></p>
+           <p> array in javascript is a special
+            variable that can hold or store multiple value in it</p>
+            <script>
+                let cricketers = ["ABD","VIRAT KOHLI","MS DHONI","ROHIT SHARMA"
+                    ,"BUMRAH","BHUVANESWAR KUMAR",28];
+                cricketers[2]= "DINESH KARTHIK";
+                let here= cricketers.toString();  
+                document.getElementById("demo").innerHTML=here;
+                </script>
+    </body>
+</html>-->
+
+<!----------------------------------------------------------------->
+
+<!--button tho vere names add chesukovataniki button vadatham ikkada
+<html>
+    <head>
+        <title> arrays in javascript </title>
+    </head>
+    <body>
+        <h1> ARRAYS IN JAVASCRIPT </h1>
+        <button onclick="sudheer()">CLICK</button>
+        <p id="demo"></p>
+        
+           <p> array in javascript is a special
+            variable that can hold or store multiple value in it</p>
+            <script>
+                let cricketers = ["ABD","VIRAT KOHLI","BUMRAH"];
+                document.getElementById("demo").innerHTML=cricketers;
+               function sudheer() {
+                cricketers.push("PATIDAR","JITESH"); //cricketers.splice(2); idhi vaduthe akkada bumrah remove ayipothadhi
+                document.getElementById("demo").innerHTML=cricketers;
+               }
+
+               </script>
+    </body>
+</html>-->
+
+
+<!---------------------------------------------------------------->
+
+<!-- ARRAY METHODS IN JAVASCRIPT-->
+    
+ <!-- <html>
+    <head>
+        <title> ARRAY LENGTH </title>
+    </head>
+    <body>
+        <h1> ARRAY LENGTH IN JAVASCRIPT</h1>
+        <p id="sudheer"></p>
+    </body>
+    <script>
+        let games = ["free fire","bgmi","wcc2","hitwicket"];
+        let size  = games.length();
+        document.getElementById("sudheer").innerHTML=size;
+        
+        // ARRAY TO STRING
+        /*if manaki string loki marchukovali ante 
+          innerHTML= games.tostring() ani isthe chalu*/
+
+        /* manaki kavalsina antha length eh thisukovali ante 
+         games.length=[2]  
+         document.getElementById("demo").innerHTML=games */
+
+    </script>
+   </html> -->
+
+<!--SOME METHODS IN ARRAYS---------------------------------------------->
+<!--<html>
+    <head>
+        <title> ARRAY LENGTH </title>
+    </head>
+    <body>
+        <h1> ARRAY LENGTH IN JAVASCRIPT</h1>
+        <p id="sudheer"></p>
+    </body>
+    <script>
+        let games = ["free fire","bgmi","wcc2","hitwicket"];
+        games.pop();
+        document.getElementById("sudheer").innerHTML=games.join(" <br> ");
+        // edhaina use cheyyachu join lo like @,#,$,!,&,*.....
+         
+        //pop out chesindhi okate kavali anukunte innerHTML=games.pop()
+ 
+        //adhe add cheyyali ankunte just games.push("football");
+        
+        /*games.shift()  use chesthe first (free fire) remove avuthadhi unnavi left ki move avuthay
+         adhe okavela only remove ayyindhi kavali ante innetHTML=games.shift()*/
+ 
+        //games.unshift("wcc3")-- use chesthe ichindhi add avuthadhi games lo so length peruguthadhi 
+
+
+ </script>
+</html> -->
+
+<!--MERGING METHOD IN ARRAYS-------------------------------------------->
+
+<html>
+    <head>
+        <title>
+            concat() method in javascript
+        </title>
+    </head>
+     <body>
+        <h1> concat() method in javascript</h1>
+        <p>concat() method is used to merges(mixing) the both values</p> 
+        <p id="sudheer"></p>
+    </body>
+    <script>
+        const games = ["ff","bgmi","wcc2"];
+        const sports = ["cricket","baseball","volleyball"];
+        const heroes = ["prabhas","ntr","aa"];
+        const merging = games.concat(sports,heroes); 
+        // merge avuthay games and sports okavela only rende merge avvali ante just only sports or heroes
+        document.getElementById("sudheer").innerHTML = merging;
+    </script>
+    </html>
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+      
+        
+      

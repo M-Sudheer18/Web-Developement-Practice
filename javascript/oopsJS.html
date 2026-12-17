@@ -1,0 +1,341 @@
+<!--<!DOCTYPE HTML>
+    <html>
+        <head>
+            <title> oops concept in javascript </title>
+        </head>
+        <body>
+            <h1> OBJECT ORIENTED PROGRAMMING LANGUAGE </h1>
+            <h2> 
+                <ul> 
+                    <li> CREATING A CAR...</li>
+                    <li> STARTING A CAR...</li>
+                    <li> STOPPING A CAR...</li>
+                </ul>
+            </h2>
+
+            <--labels istam means enter cheyyataniki box anuko--
+            <label for="brand">BRAND: </label>
+            <input type="text" id="brand" placeholder="ENTER A BRAND OF AN CAR..?(EG: FORD..)"> <br> <br>
+
+            <label for="model"> MODEL: </label>
+            <input type="text" id="model" placeholder="ENTER THE MODEL OF THE CAR..?(EG: MUSTANG...)"> <br> <br>
+
+            <label for="color"> COLOR: </label>
+            <input type="text" id="color" placeholder="ENETR THE COLOR OF THE CAR..?(EG: BLACK..)"><br> <br>
+
+            <--ippudu paina labels ki buttons isthunnam ...--
+   <br><br> <button onclick="createcar()"> CREATE CAR</button>  <br> <br>
+            <button onclick="startcar()"> START CAR </button>   <br> <br>
+            <button onclick="stopcar()"> STOP CAR </button>     <br> <br>
+
+            <p> we are creating car and starting and stopping the car using class and object in javascript </p>
+            <p id="cardetails"></p>
+            <p id="carstatus"></p>
+
+        <script>
+            
+          /*  class Car {
+                constructor(brand,model,color){
+                    this.brand = brand;
+                    this.model = model;
+                    this.color = color;
+                }
+                start(){
+                    return `${this.brand} ${this.model} is starting ..`;
+                }
+                stop(){
+                    return `${this.brand} ${this.model} is stopped ..`;
+                }    
+            }
+            let mycar ;
+
+            // CREATE CAR
+            function createcar(){
+                const brand = document.getElementById("brand").value;
+                const model = document.getElementById("model").value;
+                const color = document.getElementById("color").value;
+
+
+                if( brand && model && color ){
+                    mycar = new Car( brand , model , color);
+                        document.getElementById("cardetails").textContent = 
+                        `Car created : ${mycar.brand} ${mycar.model} ${mycar.color}`;
+                    document.getElementById("carstatus").innerHTML = "";
+                    } else {
+                       alert("FUCK ENTER THE CAR DETAILS MAN ..?");
+                    }
+                }
+
+
+                // car status button means car start button ki 
+                function startcar(){
+                    if(mycar){
+                        document.getElementById("carstatus").innerHTML = mycar.start();
+                    } else {
+                        alert("FUCK FIRST GO AND CREATE A CAR MANN");
+                    }
+                }
+                
+
+                // CAR NI STOP CHEYYATANIKI MEANS STOP() KI
+               function stopcar(){
+                if(mycar){
+                    document.getElementById("carstatus").innerHTML = mycar.stop();
+                } else {
+                    alert("FUCK FIRST GO AND FIND IF YOU CREATED CAR OR NOT BLEADY IDIOT");
+                }
+               } */
+               </script>
+        </body>
+    </html> -->
+
+
+    <html>
+        <head>
+            <title>
+               oops concept 
+            </title>
+        </head>
+        <style>
+         body{
+            color: black;
+            background-color: white;
+            
+         }
+         h1{
+            color: green;
+            font-size: 30px;
+            font-family: 'Courier New', Courier, monospace;
+            text-decoration: underline;
+            text-shadow: 0px 1px 3px rgb(227, 8, 77);
+            overflow: hidden;
+            text-transform: uppercase ; /*lower case chesthe font motham lower case ki vasthadhi*/ 
+        }
+        h2{
+           text-align: center;
+           color: blue; 
+           text-decoration: double underline darkmagenta;
+           
+        }
+        h3{
+            font-style: italic;
+            padding-left: 20px;
+            padding-right: 10px;
+            border: 3px solid black;
+            margin-left: 500px;
+            margin-right: 500px;
+            color: green;
+            background-color:cyan;
+            word-spacing: 2px;
+            border-radius: 50px;
+        }
+        
+        label{
+            color: white;
+            margin-left: 120px;
+            background-color: black;
+            font-size: 20px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-display: swap;
+           
+        }
+        input{
+            margin-left: 180px;
+            width: 400px;
+            height: 200px;
+            font-size: 20px;
+            font-display: wrap;
+            padding: 50px;
+            border: 3px solid yellowgreen;
+            border-radius: 50px;
+            font-style: italic white;
+            background-color: black;
+            }
+           button{
+            text-transform: uppercase;
+            color: black;
+            background-color: red;
+            padding: 20px;
+            margin-left: 300px;
+            border: 4px solid violet;
+            border-radius: 20px;
+           }
+           button:hover{
+            color: white; background-color: black;
+            position: absolute; cursor: crosshair; 
+            border: 5px dashed yellowgreen; border-radius: 50px;
+
+           }
+           input:hover{
+            color: green; background-color: white;
+            text-transform: uppercase; position:sticky; 
+            border: 7px double skyblue;
+           }
+           input::placeholder{
+            color: red;
+           }
+           input:hover::placeholder{
+            color: yellowgreen; background-color: white;
+            position: absolute;
+           }
+          p{
+            color: darkblue; font-size: 30px ; 
+          }
+
+        </style>
+        <body>
+            <h1> OBJECT OREINTED PROGRAMMING LANGUAGE : </h1>
+            <h2 > TOP 10 ANIME:   </h2>
+            <h3> 
+                <ul>
+                    <li>  naruto </li>
+                    <li>  one piece</li>
+                    <li>  solo leveling</li>
+                    <li>  attack on titan </li>
+                    <li>  bleech </li>
+                    <li>  haikyuu! </li>
+                    <li>  blue lock </li>
+                    <li>  boruto </li>
+                    <li>  demon slayer </li>
+                    <li>  death note </li>
+                </ul>
+            </h3>
+
+            <p> ENTERING THE NAME OF THE ANIME AND THE DETAILS ABOUT THAT PARTICULAR ANIME : </p>
+            <p id="animedetails"></p>
+            <p id="currentstatus"></p>
+            
+
+  <br> <br> <label for="anime">ANIME NAME: </label>                                           <br> <br>
+            <input type="text" id="anime" placeholder="enter anime name ">                     <br> <br> <br>
+            
+            <label for="hero"> HERO NAME:  </label>                                           <br> <br>
+            <input type="text" id="hero" placeholder="enter the hero name">                   <br> <br> <br>
+
+            <label for="heroine"> HEROINE NAME: </label>                                      <br> <br>
+            <input type="text" id="heroine" placeholder="enter the heroine name">             <br> <br> <br>
+
+            <label for="favChar"> FAV CHARACTER: </label>                                     <br> <br>
+            <input type="text" id="favChar" placeholder="enter fav character name ">          <br> <br> <br>
+
+            <label for="strongChar"> STRONG CHARACTER: </label>                               <br> <br>
+            <input type="text" id="strongChar" placeholder="enter the strong character">      <br> <br> <br>
+
+            
+            <button onclick="anime()"> NAME </button>                   <br> <br>
+            <button onclick="Hero()"> HERO NAME </button>               <br> <br>
+            <button onclick="Heroine()"> HEROINE NAME </button>         <br> <br>
+            <button onclick="FavChar()"> FAV CHAR NAME </button>        <br> <br>
+            <button onclick="StrongChar()"> STRONG CHAR NAME </button>   <br> <br>
+            <button onclick="start()">  START </button>                 <br> <br>
+            <button onclick="completed()"> COMPLETED </button>          <br> <br>                                    
+            
+           
+        <script>
+            
+            class Anime {
+                constructor(anime,hero,heroine,favChar,strongChar){
+                    this.anime      = anime        ;
+                    this.hero       = hero         ;
+                    this.heroine    = heroine      ;
+                    this.favChar    = favChar      ;
+                    this.strongChar = strongChar   ;
+                }
+                start(){
+                    return `You are starting to watch "${this.anime}" featuring ${this.hero} and ${this.heroine}.`;
+            }
+                completed(){
+                    return `You have completed watching "${this.anime}" featuring ${this.hero} and ${this.heroine}.`;
+            }
+                getHero(){
+                    return ` HERO : ${this.hero}` ;
+                }
+
+                getHeroine(){
+                    return `HEROINE : ${this.heroine}`;
+                }
+
+                getFavChar(){
+                    return `FAV CHARACTER : ${this.favChar}`;
+                }
+
+                getStrongChar(){
+                    return `STRONG CHARACTER : ${this.strongChar}`;
+                }
+        }  
+            
+           
+                let myAnime ;
+                
+                function anime(){
+                   const anime = document.getElementById("anime").value;
+                   const hero =document.getElementById("hero").value;
+                   const heroine = document.getElementById("heroine").value;
+                   const favChar = document.getElementById("favChar").value; 
+                   const strongChar = document.getElementById("strongChar").value;
+                   
+                   if( anime && hero && heroine && favChar && strongChar ){
+                    myAnime = new Anime (anime , hero , heroine , favChar , strongChar);
+                    document.getElementById("animedetails").textContent = 
+                    ` anime created = ${myAnime.anime} ${myAnime.hero} ${myAnime.heroine}`
+                    document.getElementById("currentstatus").innerHTML ="";
+                   } else {
+                    alert("enter the anime details that you are watching right ..?");
+                   }
+                }
+
+                
+
+                function start(){
+                    if(myAnime){
+                    document.getElementById("currentstatus").innerHTML = myAnime.start();
+                    } else {
+                        alert("enter the first details you bleady idoit!..");
+                    }
+                }
+
+                function completed(){
+                    if(myAnime){
+                        document.getElementById("currentstatus").innerHTML = myAnime.completed();
+                    } else {
+                      alert(" are you even listening idiot enter the first values properly..!");
+                    }
+                }
+                function Hero(){
+                    if(myAnime){
+                    document.getElementById("currentstatus").textContent = myAnime.getHero();
+                } else {
+                    alert("enter name of the hero in that anime");
+                }
+            }
+
+            function Heroine(){
+                    if(myAnime){
+                    document.getElementById("currentstatus").textContent = myAnime.getHeroine();
+                } else {
+                    alert("enter name of the heroine in that anime");
+                }
+            }
+
+            function FavChar(){
+                    if(myAnime){
+                    document.getElementById("currentstatus").textContent = myAnime.getFavChar();
+                } else {
+                    alert("enter name of the favChar in that anime");
+                }
+            }
+
+            function StrongChar(){
+                    if(myAnime){
+                    document.getElementById("currentstatus").textContent = myAnime.getStrongChar();
+                } else {
+                    alert("enter name of the strongChar in that anime");
+                }
+            }
+         </script>      
+        </body>
+    </html>
+
+            
+        
+            

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project</title>
+</head>
+<body>
+    <h1>Question 1</h1>
+    <textarea id="inputData" rows="5" cols="30">
+2
+1 10
+3 3
+    </textarea><br>
+    <button onclick="process()">Solve</button>
+    <p id="que"></p>
+
+    <script>
+        const MOD = 1e9 + 7;
+
+        function solveTraditionalArray(N, M) {
+            let dp = Array.from({ length: N + 1 }, () => new Array(M + 1).fill(0));
+            for (let j = 1; j <= M; j++) {
+                dp[1][j] = 1;
+            }
+            for (let i = 2; i <= N; i++) {
+                for (let x = 1; x <= M; x++) {
+                    for (let k = x; k <= M; k += x) {
+                        dp[i][k] = (dp[i][k] + dp[i - 1][x]) % MOD;
+                    }
+                }
+            }
+            let total = 0;
+            for (let j = 1; j <= M; j++) {
+                total = (total + dp[N][j]) % MOD;
+            }
+            return total;
+        }
+
+        function process() {
+            const input = document.getElementById("inputData").value.trim();
+            const lines = input.split('\n');
+            const T = parseInt(lines[0]);
+            let output = [];
+
+            for (let i = 1; i <= T; i++) {
+                const [N, M] = lines[i].split(' ').map(Number);
+                output.push(solveTraditionalArray(N, M));
+            }
+
+            document.getElementById("que").innerText = output.join('\n');
+        }
+    </script>
+</body>
+</html>

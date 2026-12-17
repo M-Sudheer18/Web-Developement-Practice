@@ -1,0 +1,91 @@
+
+
+<!----------SEARCH METHODS IN ARRAY OF JAVASCRIPT----------------->
+<!----- 1) Array.IndexOf()-----
+<html>
+    <head>
+        <title> Array.IndexOf() </title>
+    </head>
+    <body>
+        <h1> THE FIRST METHOD IS Array.IndexOf()  </h1>
+        <p>IndexOf() method find the exact position of the index value we want</p>
+        <p id="demo"></p>
+    </body>
+    <script>
+        const frontend = ["html","css","javascript","bootstrap","react.js"];
+        const position = frontend.indexOf("javascript") + 2;
+        document.getElementById("demo").innerHTML = "javascript is found in a position of = " +  position;
+        </script>
+</html>-->
+
+<!------  2) Array.lastIndex()---------
+<html>
+    <head>
+        <title> Array.lastIndexof()</title>
+    </head>
+    <body> 
+        <h1> Array.lastIndexOf()  </h1>
+        <p> In this method if we have two same values then 
+            it gives last value like ("sudheer","muthyala","sudheer")
+            it gives index value os "2" instead of "0" but Array.indexOf gives first
+        </p>
+        <p id="demo"></p>
+      <script>
+        const mobile = ["redmi","realme","iphone","redmi","iqoo"];
+        const position = mobile.lastIndexOf("redmi") + 20;
+        document.getElementById("demo").innerHTML = "position of the last index redmi = " + position;
+     
+        /*----- 3) Array.include()------ 
+        document.getElementById("demo").innerHTML =  mobile.includes("infinix");  ikkada infinix unte true ani vasthadhi lekapothe fasle*/
+      
+      </script>
+    </body>
+    </html> -->
+
+  <!----- 4) Array.find()-----
+<html>
+     <title>
+        Array.find()
+     </title>
+    <body>
+        <h1>Array.find()</h1>
+        <p>in this method we have to get the number that is what i want like
+            if we want to find which is the first value greater that 17 in array <br>
+            In this method it took three things : 
+            <br> <br>
+            value <br>
+            index <br>
+            Array <br></p>
+           <p id="find"></p>
+    </body>
+    <script>
+        const roll = [2,4,8,16,32,64,128];
+        let iwant = roll.find(myFunction); 
+       
+        /*---5) Array.findIndex(myFunction)----
+            okavela index value kavali anukunte just*/
+        
+        document.getElementById("find").innerHTML = "The fisrt number is greater than 16 = "+ iwant;
+        function  myFunction(value,index,Array){
+            return value > 16; // <,>,=...
+        }
+    </script>
+ </html>-->
+
+<!---- 6) Array.findlast()  ------>
+ <html>
+    <h1> Array.findlast</h1>
+    <p> in this method we get the value from last what we want</p>
+    <p id="last"></p>
+    <script>
+        const temp = [10,20,30,38,40,43,45,50,54,60];
+        let high = temp.findLast(x => x > 40); 
+
+        /*--- 7) Array.findlastindex() ------
+        if we want index value of the value then just this is */
+        
+        document.getElementById("last").innerHTML="the last temp we get =  " + high;
+    </script>
+ </html>
+
+ 

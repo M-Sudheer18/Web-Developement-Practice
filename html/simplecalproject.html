@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> SIMPLE CALCULATOR </title>
+    <meta charset="UTF-8">
+    <style>
+        body{
+           
+            font-family: arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: red;
+       }
+        #calculator {
+            background : green;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input[type="text"], select,button{
+         width: 100%;
+         padding: 10px;
+         margin: 5px 0;
+         font-size: 16px;
+         cursor: crosshair;
+         
+        }
+    button{
+        background-color:yellowgreen;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+button:hover{
+    background-color: #0056b3;
+    
+}
+</style>
+    </head>
+    <body>
+        <div id="calculator">
+            <h2> simple calculator</h2>
+            <input type="text" id="num1" placeholder="Enter first number"/>
+            <input type="text" id="num2" placeholder="Enter second number"/>
+            <select id="operation">
+                <option value="+">Add</option>
+                <option value="-">Subtract</option>
+                <option value="*">Multiply</option>
+                <option value="/">Divide</option>
+            </select>
+            <button onclick="calculate()">Calculate</button>
+            <h3 id="result">Result: </h3>
+        </div>
+
+        <script>
+            function calculate(){
+                const num1 = parseFloat(document.getElementById('num1').value);
+                const num2 = parseFloat(document.getElementById('num2').value);
+                const operation = document.getElementById('operation').value;
+                let result;
+                if(isNaN(num1) || isNaN(num2)){
+                    result="please enter valid numbers.";
+                }else{
+                    switch (operation){
+                        case '+':
+                        result= num1 + num2;
+                        break;
+                        case '-':
+                        result= num1 - num2;
+                        break;
+                        case '*':
+                        result= num1 * num2;
+                        break;
+                        case '/': 
+                        result= num2 !== 0 ? num1 / num2:"cannot divide by zero";
+                        break;
+                        default:
+                            result="invalid operation.";
+                    }
+                }
+                document.getElementById('result').innerText= "Result:" + result;
+
+        }
+        </script>
+    </body>
+</html>
+
+
+
+
+    
+
+
